@@ -54,6 +54,7 @@
           <div class="row align-items-center">
             <div class="col-md-7">
               <h2 class="heading" style = "font-family: 'Gill Sans', 'Gill Sans MT', 'Myriad Pro', 'DejaVu Sans Condensed', Helvetica, Arial, 'sans-serif';">Let the world hear the <text id="easter_egg3">voice </text> of Chinese Engineers</h2>
+              <h2 class="heading" style = "font-family: 'Gill Sans', 'Gill Sans MT', 'Myriad Pro', 'DejaVu Sans Condensed', Helvetica, Arial, 'sans-serif';">让世界倾听我们的<text id="easter_egg3">声音 </text></h2>
             </div>
           </div>
         </div>
@@ -61,62 +62,26 @@
       
     </div>
   </div>
-  
 
-  <div class="site-section">
-    <div class="container">
-      <div class="row">
-
-        <div class="col-md-4">
-          <div class="media block-6">
-<!--            <div class="icon"><span class="flaticon-first-aid-kit"></span></div>-->
-            <div class="media-body">
-              <h3 class="heading">Inspiration Talk</h3>
-              <p>An engineeing version of TEDx in UCSD hosted by CES. The best way to learn about frontier science and obtain connections with professors.</p>
-              <p><a href=#></a></p>
-            </div>
-          </div>     
-        </div>
-
-        <div class="col-md-4">
-          <div class="media block-6">
-<!--            <div class="icon"><span class="flaticon-first-aid-kit"></span></div>-->
-            <div class="media-body">
-              <h3 class="heading">Grad School Application Roundtables</h3>
-              <p>A roundtable dinner party that gathers some of the most intelligent senior UCSD graduates who are about to persue their graduate school degrees.</p>
-              <p><a href="#Grad School app"></a></p>
-            </div>
-          </div>  
-        </div>
-
-        <div class="col-md-4">
-          <div class="media block-6">
-<!--            <div class="icon"><span class="flaticon-people"></span></div>-->
-            <div class="media-body">
-              <h3 class="heading">Join us and change the world</h3>
-              <p>If you consider yourself as a passionate, ambitous and innovate indivisual who is currently persuing a degress in Science and Engineering, come, join us and let CES redefine your world.</p>
-              <p><a href="#"></a></p>
-            </div>
-          </div> 
-        </div>
-
-      </div>
-    </div>
-  </div> <!-- .site-section -->
-
-
-
-  <div class="featured-donate overlay-color" style="background-image: url('images/ces_bg.jpg');">
+  <div class="featured-donate overlay-color" style="background-image: url('images/2024-2025photo/GroupPhoto/Bonefire2024Fall.JPG');">
     
     <div class="container">
       <div class="row">
         <div class="col-lg-8 order-lg-2 mb-3 mb-lg-0">
-          <img src="images/family2020.jpg" alt="Image placeholder" class="img-fluid">
+          <div class="fade-gallery">
+            <img src="images/2024-2025photo/Gallery/Departments/LB/LB2024-2025.JPG" class="active" alt="Leadership Board">
+            <img src="images/2024-2025photo/Gallery/Departments/CDP/CDP2024-2025.jpg" alt="CDP Department">
+            <img src="images/2024-2025photo/Gallery/Departments/Media/Media2024-2025.jpg" alt="Media Department">
+            <img src="images/2024-2025photo/Gallery/Departments/HR/HR2024-2025.jpg" alt="HR Department">
+            <img src="images/2024-2025photo/Gallery/Departments/DAD/DAD2024-2025.jpg" alt="DAD Department">
+            <img src="images/2024-2025photo/Gallery/Departments/BD/BD2024-2025.jpg" alt="BD Department">
+          </div>
         </div>
         <div class="col-lg-4 pr-lg-5">
-          <span class="featured-text mb-3 d-block">CES 2020</span>
-          <h2>2020 CES Crews</h2>
+          <span class="fered-text mb-3 d-block">CES 2025</span>
+          <h2>2025 CES Crews | 2025 CES 团队介绍</h2>
           <p class="mb-3">Concurrently, CES is consisted of not only UCSD juniors, sophomores and freshmans who excel in their studies, but also senior graduates who are already admitted by prestigous schools such as Columbia University, UC Berkeley and so on. </p>
+          <p class="mb-3">CES团队不仅由加州大学圣地亚哥分校那些学业出众的本科和硕士学生组成，同时也汇聚了已被哥伦比亚大学、加州大学伯克利分校等知名院校录取的优秀毕业生校友，分布在美国前三十的顶级研究型大学里。</p>
           <span class="donation-time mb-3">CES Alumini landed in top 30 American Graduate Institutes</span>
           <div class="progress custom-progress">
             <div class="progress-bar bg-warning" role="progressbar" style="width: 100%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
@@ -124,109 +89,200 @@
           
           <p><a href="contact.html" target="_blank" class="btn btn-primary btn-hover-white py-3 px-5">Connect with CES today</a></p>
         </div>
-        
       </div>
     </div>
+  </div>
 
-  </div> <!-- .featured-donate -->
+  <style>
+    .fade-gallery {
+      position: relative;
+      width: 100%;
+      height: 588px;
+      background-image: url('images/2024-2025photo/GroupPhoto/Bonefire2024Fall.JPG');
+      background-size: cover;
+      background-position: center;
+    }
+    .fade-gallery img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+      z-index: 1;
+    }
+    .fade-gallery img.active {
+      opacity: 1;
+    }
+    .department-intro {
+      margin-bottom: 2rem;
+    }
+    .department-item {
+      cursor: pointer;
+      transition: color 0.2s;
+      position: relative;
+    }
+    .department-icon {
+      font-size: 48px; /* 或者你图标的大小 */
+      margin-bottom: 15px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 1;
+      transition: opacity 0.3s ease;
+    }
+    .department-label, .department-label-cn {
+      font-size: 18px;
+      font-weight: 500;
+      color: #333;
+      transition: color 0.2s;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 10px;
+    }
+    .department-text-cn {
+      height: 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-size: 14px;
+      font-weight: 500;
+      color: #333;
+      line-height: 1.2;
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      pointer-events: none;
+    }
+    .text-line {
+      margin: 1px 0;
+    }
+  </style>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const images = document.querySelectorAll('.fade-gallery img');
+      let currentIndex = 0;
+
+      // 确保第一张图片显示
+      images[0].classList.add('active');
+
+      function showNextImage() {
+        images[currentIndex].classList.remove('active');
+        currentIndex = (currentIndex + 1) % images.length;
+        images[currentIndex].classList.add('active');
+      }
+
+      setInterval(showNextImage, 3000);
+    });
+  </script>
+
+  <div class="department-intro row justify-content-center mb-5" style="margin-top: 3rem;">
+    <div class="col-6 col-md-2 text-center department-item" data-cn="主席团">
+      <div class="department-icon">
+        <img src="images/department_icons/lb.svg" alt="LB" style="width:48px;height:48px;">
+      </div>
+      <div class="department-text-cn" style="display:none;">
+        <div class="text-line">部门规划</div>
+        <div class="text-line">活动展望</div>
+        <div class="text-line">招新纳贤</div>
+      </div>
+      <div class="department-label">LB</div>
+      <div class="department-label-cn" style="display:none;">主席团</div>
+    </div>
+    <div class="col-6 col-md-2 text-center department-item" data-cn="人事部">
+      <div class="department-icon">
+        <img src="images/department_icons/hr.svg" alt="HR" style="width:48px;height:48px;">
+      </div>
+      <div class="department-text-cn" style="display:none;">
+        <div class="text-line">内联活动</div>
+        <div class="text-line">外联机构</div>
+        <div class="text-line">部门互联</div>
+      </div>
+      <div class="department-label">HR</div>
+      <div class="department-label-cn" style="display:none;">人事部</div>
+    </div>
+    <div class="col-6 col-md-2 text-center department-item" data-cn="职业发展部">
+      <div class="department-icon">
+        <img src="images/department_icons/cdp.svg" alt="CDP" style="width:48px;height:48px;">
+      </div>
+      <div class="department-text-cn" style="display:none;">
+        <div class="text-line">职场规划</div>
+        <div class="text-line">简历修改</div>
+        <div class="text-line">职业辅导</div>
+      </div>
+      <div class="department-label">CDP</div>
+      <div class="department-label-cn" style="display:none;">职业发展部</div>
+    </div>
+    <div class="col-6 col-md-2 text-center department-item" data-cn="学术发展部">
+      <div class="department-icon">
+        <img src="images/department_icons/dad.svg" alt="DAD" style="width:48px;height:48px;">
+      </div>
+      <div class="department-text-cn" style="display:none;">
+        <div class="text-line">学术活动</div>
+        <div class="text-line">前沿探索</div>
+        <div class="text-line">学术规划</div>
+      </div>
+      <div class="department-label">DAD</div>
+      <div class="department-label-cn" style="display:none;">学术发展部</div>
+    </div>
+    <div class="col-6 col-md-2 text-center department-item" data-cn="媒体部">
+      <div class="department-icon">
+        <img src="images/department_icons/media.svg" alt="MEDIA" style="width:48px;height:48px;">
+      </div>
+      <div class="department-text-cn" style="display:none;">
+        <div class="text-line">媒体宣传</div>
+        <div class="text-line">创意视频</div>
+        <div class="text-line">推文制作</div>
+      </div>
+      <div class="department-label">MEDIA</div>
+      <div class="department-label-cn" style="display:none;">媒体部</div>
+    </div>
+    <div class="col-6 col-md-2 text-center department-item" data-cn="商业部">
+      <div class="department-icon">
+        <img src="images/department_icons/bd.svg" alt="BD" style="width:48px;height:48px;">
+      </div>
+      <div class="department-text-cn" style="display:none;">
+        <div class="text-line">招商引资</div>
+        <div class="text-line">合作共赢</div>
+        <div class="text-line">收支分明</div>
+      </div>
+      <div class="department-label">BD</div>
+      <div class="department-label-cn" style="display:none;">商业部</div>
+    </div>
+  </div>
 
   <div class="site-section fund-raisers">
     <div class="container">
-      <div class="row mb-5">
-        <div class="col-md-12">
-          <h2>Recent Events</h2>
-        </div>
-      </div>
-
-      <div class="row">
-        
-        <div class="col-md-12 block-11">
-          <div class="nonloop-block-11 owl-carousel">
-        
-    <div class="card fundraise-item">
-      <a href="https://mp.weixin.qq.com/s/ODN-HJWeD8va4g81tR7xDQ" target="_blank"><img class="card-img-top" src="images/wechat_photos/drone_pic.png" alt="Image placeholder"></a>
-      <div class="card-body">
-      <h3 class="card-title"><a href="https://mp.weixin.qq.com/s/ODN-HJWeD8va4g81tR7xDQ" target="_blank">无人机航拍｜2020年校园大改动，Sixer恐成最大赢家……</a></h3>
-      <p class="card-text">
-        2020年UCSD校园大改动，今年秋季，Sixth College位于Marshall和Muir中间的新宿舍楼投入使用...
-        <a href="https://mp.weixin.qq.com/s/ODN-HJWeD8va4g81tR7xDQ" target="_blank">[点击阅读]</a>
-      </p>
-      </p>
-      </div>
-    </div>
-            
-		<div class="card fundraise-item">
-		  <a href="https://mp.weixin.qq.com/s/JrkgdQb93iz2iNpgDLh76w" target="_blank"><img class="card-img-top" src="images/Grad Panel 2.jpg" alt="Image placeholder"></a>
-		  <div class="card-body">
-			<h3 class="card-title"><a href="https://mp.weixin.qq.com/s/JrkgdQb93iz2iNpgDLh76w" target="_blank">Grad Panel: Bioengineering</a></h3>
-      <p class="card-text">A series of grad panels targeting bioengineering majors. &ensp;
-        <a href="content/Resume Guidelines.pdf" target="_blank">Click here for a resume guideline.</a>
-      </p>
-		  </div>
-		</div>
-			  
-		<div class="card fundraise-item">
-		  <a href="https://mp.weixin.qq.com/s/RvNL9pLb01jZsDFG_9MWpQ" target="_blank"><img class="card-img-top" src="images/Grad Panel.jpg" alt="Image placeholder"></a>
-		  <div class="card-body">
-			<h3 class="card-title"><a href="https://mp.weixin.qq.com/s/RvNL9pLb01jZsDFG_9MWpQ" target="_blank">Grad Panel: Computer Science</a></h3>
-			<p class="card-text">Learn from recent graduates and professors on how to develop a strong grad school application</p>
-		  </div>
-		</div>
-			  
-		<div class="card fundraise-item">
-		  <a href="https://mp.weixin.qq.com/s/F03OnT4tQCU1bU0-C8KC9g" target="_blank"><img class="card-img-top" src="images/GRE workshop.jpg" alt="Image placeholder"></a>
-		  <div class="card-body">
-			<h3 class="card-title"><a href="https://mp.weixin.qq.com/s/F03OnT4tQCU1bU0-C8KC9g" target="_blank">GRE Workshop</a></h3>
-			<p class="card-text">Wondering what is GRE and how should you prepare for it? &ensp;Here are some advices from a history major student</p>
-		  </div>
-		</div>
-			  
-		<div class="card fundraise-item">
-		  <a href="https://mp.weixin.qq.com/s/F03OnT4tQCU1bU0-C8KC9g" target="_blank"><img class="card-img-top" src="images/CDP.jpg" alt="Image placeholder"></a>
-		  <div class="card-body">
-			<h3 class="card-title"><a href="https://mp.weixin.qq.com/s/F03OnT4tQCU1bU0-C8KC9g" target="_blank">Career Development Symposium</a></h3>
-			<p class="card-text">A career development event targeting DSC and CSE majors</p>
-		  </div>
-		</div>
-		
-	   <div class="card fundraise-item">
-		  <a href="content/Resume Guidelines.pdf" target="_blank"><img class="card-img-top" src="images/Profile Building.jpg" alt="Image placeholder"></a>
-		  <div class="card-body">
-			<h3 class="card-title"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdX8bym3d-OvjB3TxbcAIJUGuVtMbeHRzupbgcqTb7SjibYHA/viewform?usp=sf_link" target="_blank">Professional Profile Building</a></h3>
-			<p class="card-text">A resume critique and interview prep event open to all international students</p>
-		  </div>
-		</div>
-			  
-	    <div class="card fundraise-item">
-		  <a href="#" ><img class="card-img-top" src="images/grad_roundtable.jpg" alt="Image placeholder"></a>
-		  <div class="card-body">
-			<h3 class="card-title"><a href="#" id="Grad School app" >Grad School Application Roundtables</a></h3>
-			<p class="card-text">Some of the most accomplished UCSD alumni share their stories on graduate school application.</p>
-		  </div>
-		</div>
-			  
-           
-          </div>
-        </div>
-      </div>
+      <div id="recent-events-container" style="margin-top: 1rem;"></div>
     </div>
   </div> <!-- .section -->
 
 
  
 
-  <div class="featured-section overlay-color-2" style="background-image: url('images/bg_3.jpg');">
+  <div class="featured-section overlay-color-2" style="background-image: url('images/2024-2025photo/Gallery/Departments/LB/LB2024-2025.JPG');">
     
     <div class="container">
       <div class="row">
 
         <div class="col-md-6">
-          <img src="images/bg_3.jpg" alt="Image placeholder" class="img-fluid">
+          <img src="images/2024-2025photo/Gallery/Departments/LB/LB2024-2025.JPG" alt="Image placeholder" class="img-fluid">
         </div>
 
         <div class="col-md-6 pl-md-5">
           <span class="featured-text d-block mb-3">Next Generation Leadership</span>
-          <h2>2020 CES Leader Board</h2>
+          <h2>2025 CES Leader Board</h2>
           <!-- <p class="mb-3">More content to be filled up with.</p> -->
           <span class="fund-raised d-block mb-5">We strive to be better...</span>
 
@@ -316,6 +372,7 @@
   <!-- <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script> -->
   <!-- <script src="js/google-map.js"></script> -->
   <script src="js/main.js"></script>
+  <script src="js/eventsData.js"></script>
     
   <script>
       function showImg(id) {
@@ -327,6 +384,29 @@
         document.getElementById(id).style.zIndex = "-1";
       }
   </script>
+
+  <script>
+document.querySelectorAll('.department-item').forEach(function(item) {
+  item.addEventListener('mouseenter', function() {
+    // Hide icon and show three-line text using opacity
+    this.querySelector('.department-icon').style.opacity = '0';
+    this.querySelector('.department-text-cn').style.opacity = '1';
+    this.querySelector('.department-text-cn').style.display = 'flex';
+    // Hide English label and show Chinese label
+    this.querySelector('.department-label').style.display = 'none';
+    this.querySelector('.department-label-cn').style.display = 'block';
+  });
+  item.addEventListener('mouseleave', function() {
+    // Show icon and hide three-line text using opacity
+    this.querySelector('.department-icon').style.opacity = '1';
+    this.querySelector('.department-text-cn').style.opacity = '0';
+    this.querySelector('.department-text-cn').style.display = 'none';
+    // Show English label and hide Chinese label
+    this.querySelector('.department-label').style.display = 'block';
+    this.querySelector('.department-label-cn').style.display = 'none';
+  });
+});
+</script>
 
   <!-- The core Firebase JS SDK is always required and must be listed first -->
   <script src="https://www.gstatic.com/firebasejs/7.21.1/firebase-app.js"></script>

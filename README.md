@@ -24,11 +24,13 @@ Photo Resource: https://photos.app.goo.gl/PNphkr12abVZuNpP8
 
 | Task                     | Description                                                  | Completed                         |
 | ------------------------ | ------------------------------------------------------------ | --------------------------------- |
-| Update Members           | Adding names and roles for the newest members 2021 - 2022    | ![](https://progress-bar.dev/25/) |
-| Update Business Partners | Adding logos and short descriptions + links in the contact section about CES's business collaborators | ![](https://progress-bar.dev/0/)  |
-| Member + Alumni Login    | Creating a new section prompting alumni and members of CES to login. Logged in users should be able to access hidden contents of the website. | ![](https://progress-bar.dev/0/)  |
-| Update Gallery pictures  | Updating the gallery section with most recent pictures       | ![](https://progress-bar.dev/0/)  |
-| Set up Google Analytics  | Setting up google analytics to track visitor traffic         | ![](https://progress-bar.dev/0/)  |
+| Update Members           | Adding names and roles for the newest members 2024-2025      |  |
+| Update Business Partners | Adding logos and short descriptions + links in the contact section about CES's business collaborators |  |
+| Update Gallery pictures  | Updating the gallery section with most recent pictures       |  |
+| Update HomePage| Update the newest events on the homepage, contents of intro and links| |
+| Update contact| update newest contact info at the page||
+| Set up Google Analytics??  | Setting up google analytics to track visitor traffic         |  |
+| Member + Alumni Login??    | Creating a new section prompting alumni and members of CES to login. Logged in users should be able to access hidden contents of the website. |  |
 
 ## Getting Started
 
@@ -51,15 +53,15 @@ Installation:
 
 | Contributor   | Email         | Role         |
 | ------------- | ------------- |------------- |
-| Wanjun Gu     | wagu@health.ucsd.edu | Developer |
-| Yueqian Ma    | yum001@ucsd.edu     | Developer                          |
-| Yueqing Qiao  | y2qiao@ucsd.edu     | Designer                           |
-| Xuezheng Wang | xuw005@ucsd.edu     | Photographer                       |
+| Anthony Chu     | abc004@ucsd.edu | Developer |
+|  |     | Developer                          |
+|  |     | Designer                           |
+|  |     | Photographer                       |
 
 **All right reserved by Chinese Engineering Society at UCSD.**
 
 ## Acknowledgments
 
-UCSD Chinese Engineering Society Crew 2020 - 2021
+UCSD Chinese Engineering Society Crew 2024-2025
 <br>
 Colorlib - Informational and well-designed templates
