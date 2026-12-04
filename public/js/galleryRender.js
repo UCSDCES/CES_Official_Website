@@ -5,7 +5,6 @@ function renderGallery() {
       <img src="{{{img}}}" alt="Image placeholder" class="img-fluid">
     </a>`;
 
-
   // please change these file to add more images
   // e.g.
   // 'img_1.jpg',
@@ -16,44 +15,22 @@ function renderGallery() {
   // 'img_6.jpg',
   //  path names will be appended automatically
   //  images will appear in this order
-  var strs = [
-    'IMG_1.jpg',
-    'IMG_10.jpg',
-    'IMG_11.jpg',
-    'IMG_12.jpg',
-    'IMG_13.jpg',
-    'IMG_14.jpg',
-    'IMG_2.jpg',
-    'IMG_3.jpg',
-    'IMG_4.jpg',
-    'IMG_5.jpg',
-    'IMG_6.jpg',
-    'IMG_7.jpg',
-    'IMG_8.jpg',
-    'IMG_9.jpg',
-    'IMG_16.jpg',
-    'IMG_17.jpg',
-    'IMG_18.jpg',
-    'IMG_19.jpg',
-    'IMG_20.jpg',
-    'IMG_22.jpg',
-    'IMG_23.jpg',
-    'IMG_24.jpg',
-    'IMG_25.jpg',
-    'IMG_26.jpg',
-    'IMG_28.jpg',
-    'IMG_29.jpg',
-    'IMG_30.jpg',
-	'cat_1.jpg',
-	'dog_1.jpg',
-	'image_100.jpg'
+  var strs = ["38aac9e45bd9ab5f100ab2f21b133cf8.jpg", "55f23fb465dca08addbcf0c24d28df73.jpg", "304dd2818206523ba2fe85e62eaa1863.JPG", 
+    "837c562af0a010840059000886ce1e52.jpg", "940714a56b7f0e2eeefc02fc8b10ca9c.jpg", "a013c4da65f61e8abf317b994a9d029b.jpg", 
+    "b654fdfc46b0778304bc3aec67b0b687.jpg", "b39502c8615e04de9ef032c008c31988.jpg", "e457a068de651ce6b4b318a11ee38108.jpg"
   ];
 
-  var node = document.getElementById('gallery-content');
+  var node = document.getElementById("gallery-content");
   for (var imgPath of strs) {
-    var cp = template.replace("{{{img}}}", 'images/Gallery/' + imgPath);
-    cp = cp.replace("{{{img}}}", 'images/Gallery/' + imgPath);
-    var temp = document.createElement('div');
+    var cp = template.replace(
+      "{{{img}}}",
+      "images/2024-2025photo/GroupPhoto/" + imgPath
+    );
+    cp = cp.replace(
+      "{{{img}}}",
+      "images/2024-2025photo/GroupPhoto/" + imgPath
+    );
+    var temp = document.createElement("div");
     temp.className = "col-md-4";
     temp.innerHTML = cp;
     node.append(temp);
